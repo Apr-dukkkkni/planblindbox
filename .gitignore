@@ -1,0 +1,84 @@
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+# Local configuration, secrets and runtime data
+.env
+.env.*
+!.env.example
+node_modules/
+*.pkcs8
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+*.bak
+*.db
+*.db-wal
+*.db-shm
+/mod-server/data/avatars/
+/data/avatars/
+/mod-server/cors-diagnostics_*/
+/source-review-packages/
+/PlanBlindBox-ModServer-Latest.zip
+/PlanBlindBox-full-source*.zip
+/perf/perf_seed_*.sql
+
+# Local/generated files and release preparation
+**/.dart_tool/
+**/.flutter-plugins-dependencies
+**/.gradle/
+**/local.properties
+**/key.properties
+**/flutter/ephemeral/
+**/GeneratedPluginRegistrant.java
+**/__pycache__/
+*.log
+*.pk8
+*.pfx
+*.apk
+*.aab
+/PlanBlindBox-*.zip
+/PlanBlindBox_*.zip
+/plan_mod_market_before_*.sql
+/mods.json
+/mods_headers.txt
+/perf/perf_seed.sql
+/opaque-service/.pbb_*
+
+# Local dependencies and historical reports
+node_modules/
+*.log
+/perf/docx/
+/mod-server/cors-diagnostics_*/
